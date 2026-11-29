@@ -399,27 +399,27 @@ window.FRANKY_SYNC_DATA = {
     },
     {
       "name": "DigitalNomad",
-      "rallySize": 70400.0,
+      "rallySize": 72400.0,
       "rallySizePlus": false,
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 884.0,
+          "powerM": 900.0,
           "troopType": "rider"
         },
         {
           "apcNo": 2,
-          "powerM": 325.0,
+          "powerM": 333.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 292.0,
+          "powerM": 305.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 4,
-          "powerM": 200.0,
+          "powerM": 207.0,
           "troopType": "none"
         }
       ]
