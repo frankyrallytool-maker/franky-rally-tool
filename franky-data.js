@@ -692,17 +692,17 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 590.0,
+          "powerM": 630.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 2,
-          "powerM": 339.0,
+          "powerM": 365.0,
           "troopType": "rider"
         },
         {
           "apcNo": 3,
-          "powerM": 125.0,
+          "powerM": 135.0,
           "troopType": "fighter"
         }
       ]
@@ -816,22 +816,22 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1150.0,
+          "powerM": 1170.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 2,
-          "powerM": 434.0,
+          "powerM": 463.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 303.0,
+          "powerM": 308.0,
           "troopType": "rider"
         },
         {
           "apcNo": 4,
-          "powerM": 226.0,
+          "powerM": 230.0,
           "troopType": "fighter"
         }
       ]
@@ -946,22 +946,22 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 2050.0,
+          "powerM": 2180.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 2,
-          "powerM": 864.0,
+          "powerM": 1030.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 392.8,
+          "powerM": 466.89,
           "troopType": "rider"
         },
         {
           "apcNo": 4,
-          "powerM": 316.0,
+          "powerM": 406.7,
           "troopType": "fighter"
         }
       ]
