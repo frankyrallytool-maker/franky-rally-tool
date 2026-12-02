@@ -1238,22 +1238,22 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 608.0,
+          "powerM": 693.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 2,
-          "powerM": 378.0,
+          "powerM": 442.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 178.0,
+          "powerM": 185.0,
           "troopType": "rider"
         },
         {
           "apcNo": 4,
-          "powerM": 109.0,
+          "powerM": 114.0,
           "troopType": "fighter"
         }
       ]
@@ -1517,27 +1517,27 @@ window.FRANKY_SYNC_DATA = {
     },
     {
       "name": "SilviPa",
-      "rallySize": 68400.0,
+      "rallySize": 71600.0,
       "rallySizePlus": false,
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1200.0,
+          "powerM": 1220.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 2,
-          "powerM": 398.0,
+          "powerM": 409.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 221.0,
+          "powerM": 240.0,
           "troopType": "none"
         },
         {
           "apcNo": 4,
-          "powerM": 168.0,
+          "powerM": 169.0,
           "troopType": "none"
         }
       ]
