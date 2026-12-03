@@ -843,22 +843,22 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1800.0,
+          "powerM": 2.22,
           "troopType": "shooter"
         },
         {
           "apcNo": 2,
-          "powerM": 886.9,
+          "powerM": 1.16,
           "troopType": "fighter"
         },
         {
           "apcNo": 3,
-          "powerM": 545.6,
+          "powerM": 657.65,
           "troopType": "rider"
         },
         {
           "apcNo": 4,
-          "powerM": 302.8,
+          "powerM": 393.08,
           "troopType": "none"
         }
       ]
