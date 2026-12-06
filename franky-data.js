@@ -404,7 +404,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 900.0,
+          "powerM": 15058.0,
           "troopType": "rider"
         },
         {
