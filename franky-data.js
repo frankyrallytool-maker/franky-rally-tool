@@ -1063,17 +1063,17 @@ window.FRANKY_SYNC_DATA = {
         {
           "apcNo": 1,
           "powerM": 756.0,
-          "troopType": "fighter"
+          "troopType": "none"
         },
         {
           "apcNo": 2,
           "powerM": 390.0,
-          "troopType": "rider"
+          "troopType": "none"
         },
         {
           "apcNo": 3,
           "powerM": 373.0,
-          "troopType": "shooter"
+          "troopType": "none"
         }
       ]
     },
