@@ -670,12 +670,12 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1340.0,
+          "powerM": 1520.0,
           "troopType": null
         },
         {
           "apcNo": 2,
-          "powerM": 532.0,
+          "powerM": 605.0,
           "troopType": null
         },
         {
