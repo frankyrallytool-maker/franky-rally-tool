@@ -36,7 +36,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 999.2,
+          "powerM": 1120.0,
           "troopType": "none"
         },
         {
@@ -119,7 +119,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1100.0,
+          "powerM": 1223.0,
           "troopType": "fighter"
         },
         {
@@ -158,7 +158,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 738.5,
+          "powerM": 1160.0,
           "troopType": null
         },
         {
@@ -202,7 +202,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1220.0,
+          "powerM": 1360.0,
           "troopType": "fighter"
         },
         {
@@ -229,7 +229,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 575.0,
+          "powerM": 1050.0,
           "troopType": null
         },
         {
@@ -298,11 +298,6 @@ window.FRANKY_SYNC_DATA = {
       "rallySize": 75200.0,
       "rallySizePlus": false,
       "apcs": [
-        {
-          "apcNo": 1,
-          "powerM": 15434.0,
-          "troopType": "shooter"
-        },
         {
           "apcNo": 2,
           "powerM": 705.0,
@@ -382,7 +377,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1450.0,
+          "powerM": 1490.0,
           "troopType": "fighter"
         },
         {
@@ -404,7 +399,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 15058.0,
+          "powerM": 1000.0,
           "troopType": "rider"
         },
         {
@@ -498,7 +493,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1.0,
+          "powerM": 1160.0,
           "troopType": "fighter"
         },
         {
@@ -582,7 +577,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 927.0,
+          "powerM": 961.0,
           "troopType": null
         },
         {
@@ -643,7 +638,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 846.3,
+          "powerM": 1430.0,
           "troopType": "fighter"
         },
         {
@@ -670,7 +665,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1520.0,
+          "powerM": 1540.0,
           "troopType": null
         },
         {
@@ -692,7 +687,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 630.0,
+          "powerM": 648.0,
           "troopType": "shooter"
         },
         {
@@ -789,7 +784,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1320.0,
+          "powerM": 1610.0,
           "troopType": "fighter"
         },
         {
@@ -816,22 +811,22 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1170.0,
+          "powerM": 1310.0,
           "troopType": "fighter"
         },
         {
           "apcNo": 2,
-          "powerM": 463.0,
+          "powerM": 472.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 3,
-          "powerM": 308.0,
+          "powerM": 312.0,
           "troopType": "rider"
         },
         {
           "apcNo": 4,
-          "powerM": 230.0,
+          "powerM": 258.0,
           "troopType": "fighter"
         }
       ]
@@ -843,12 +838,12 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 2.22,
+          "powerM": 2206.0,
           "troopType": "shooter"
         },
         {
           "apcNo": 2,
-          "powerM": 1.16,
+          "powerM": 1160.0,
           "troopType": "fighter"
         },
         {
@@ -946,7 +941,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 2180.0,
+          "powerM": 2300.0,
           "troopType": "fighter"
         },
         {
@@ -973,7 +968,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 872.0,
+          "powerM": 915.0,
           "troopType": "fighter"
         },
         {
@@ -1062,7 +1057,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 756.0,
+          "powerM": 1380.0,
           "troopType": "none"
         },
         {
@@ -1084,7 +1079,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1140.0,
+          "powerM": 1170.0,
           "troopType": "fighter"
         },
         {
@@ -1216,7 +1211,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 950.0,
+          "powerM": 1220.0,
           "troopType": null
         },
         {
@@ -1398,7 +1393,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 2300.0,
+          "powerM": 2580.0,
           "troopType": "fighter"
         },
         {
@@ -1522,7 +1517,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1220.0,
+          "powerM": 1250.0,
           "troopType": "fighter"
         },
         {
@@ -1549,7 +1544,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1115.0,
+          "powerM": 1950.0,
           "troopType": null
         },
         {
@@ -1571,7 +1566,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1000.0,
+          "powerM": 1800.0,
           "troopType": "fighter"
         },
         {
@@ -1599,7 +1594,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 1120.0,
+          "powerM": 1740.0,
           "troopType": null
         },
         {
@@ -1621,7 +1616,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 710.0,
+          "powerM": 937.0,
           "troopType": null
         },
         {
@@ -1704,7 +1699,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 818.0,
+          "powerM": 1190.0,
           "troopType": null
         },
         {
@@ -1726,7 +1721,7 @@ window.FRANKY_SYNC_DATA = {
       "apcs": [
         {
           "apcNo": 1,
-          "powerM": 860.0,
+          "powerM": 1240.0,
           "troopType": null
         },
         {
@@ -1780,11 +1775,6 @@ window.FRANKY_SYNC_DATA = {
       "rallySize": null,
       "rallySizePlus": false,
       "apcs": [
-        {
-          "apcNo": 1,
-          "powerM": 1060.0,
-          "troopType": null
-        },
         {
           "apcNo": 2,
           "powerM": 330.0,
